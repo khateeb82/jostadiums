@@ -1,0 +1,35 @@
+{
+  "common": {
+    "appName": "JoStadiums",
+    "appDescription": "Jordan Sports Stadiums Booking Platform",
+    "login": "Login",
+    "register": "Register",
+    "email": "Email",
+    "password": "Password",
+    "rememberMe": "Remember me",
+    "forgotPassword": "Forgot password?",
+    "loggingIn": "Logging in...",
+    "dontHaveAccount": "Don't have an account?",
+    "registerNow": "Register now"
+  },
+  "home": {
+    "title": "JoStadiums",
+    "description": "Jordan Sports Stadiums Booking Platform",
+    "loginButton": "Login",
+    "registerButton": "Create New Account"
+  },
+  "login": {
+    "welcome": "Welcome Back",
+    "subtitle": "Sign in to your account",
+    "emailLabel": "Email",
+    "passwordLabel": "Password",
+    "emailPlaceholder": "example@email.com",
+    "passwordPlaceholder": "••••••••",
+    "rememberMe": "Remember me",
+    "forgotPassword": "Forgot password?",
+    "loginButton": "Login",
+    "loggingIn": "Logging in...",
+    "noAccount": "Don't have an account?",
+    "registerLink": "Register now"
+  }
+}

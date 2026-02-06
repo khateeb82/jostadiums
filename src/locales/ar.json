@@ -1,0 +1,35 @@
+{
+  "common": {
+    "appName": "JoStadiums",
+    "appDescription": "منصة حجز الملاعب الرياضية في الأردن",
+    "login": "تسجيل الدخول",
+    "register": "تسجيل",
+    "email": "البريد الإلكتروني",
+    "password": "كلمة المرور",
+    "rememberMe": "تذكرني",
+    "forgotPassword": "نسيت كلمة المرور؟",
+    "loggingIn": "جاري تسجيل الدخول...",
+    "dontHaveAccount": "ليس لديك حساب؟",
+    "registerNow": "سجل الآن"
+  },
+  "home": {
+    "title": "JoStadiums",
+    "description": "منصة حجز الملاعب الرياضية في الأردن",
+    "loginButton": "تسجيل الدخول",
+    "registerButton": "إنشاء حساب جديد"
+  },
+  "login": {
+    "welcome": "مرحباً بك",
+    "subtitle": "سجل الدخول إلى حسابك",
+    "emailLabel": "البريد الإلكتروني",
+    "passwordLabel": "كلمة المرور",
+    "emailPlaceholder": "example@email.com",
+    "passwordPlaceholder": "••••••••",
+    "rememberMe": "تذكرني",
+    "forgotPassword": "نسيت كلمة المرور؟",
+    "loginButton": "تسجيل الدخول",
+    "loggingIn": "جاري تسجيل الدخول...",
+    "noAccount": "ليس لديك حساب؟",
+    "registerLink": "سجل الآن"
+  }
+}
